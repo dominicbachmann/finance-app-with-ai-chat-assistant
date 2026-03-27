@@ -1,0 +1,26 @@
+diff --git a/node_modules/@hashbrownai/core/index.cjs.js b/node_modules/@hashbrownai/core/index.cjs.js
+index c949a53..f8f67b2 100644
+--- a/node_modules/@hashbrownai/core/index.cjs.js
++++ b/node_modules/@hashbrownai/core/index.cjs.js
+@@ -1123,7 +1123,7 @@ const AnyOfType = HashbrownTypeCtor({
+         continue;
+       }
+     }
+-    if (parsedObject == null) {
++    if (parsedObject === undefined) {
+       throw new Error(`All options in anyOf failed parsing at: ${path.join('.')}`);
+     }
+     return parsedObject;
+diff --git a/node_modules/@hashbrownai/core/index.esm.js b/node_modules/@hashbrownai/core/index.esm.js
+index edcc358..0f82454 100644
+--- a/node_modules/@hashbrownai/core/index.esm.js
++++ b/node_modules/@hashbrownai/core/index.esm.js
+@@ -1121,7 +1121,7 @@ const AnyOfType = HashbrownTypeCtor({
+         continue;
+       }
+     }
+-    if (parsedObject == null) {
++    if (parsedObject === undefined) {
+       throw new Error(`All options in anyOf failed parsing at: ${path.join('.')}`);
+     }
+     return parsedObject;
